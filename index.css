@@ -1,0 +1,157 @@
+body{
+    display: flex;
+    justify-content:center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 350px;
+    height: fit-content;
+    border: 3px solid black;
+    background-color: rgba(1, 2, 38, 1);
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.header{
+    background-color: rgba(186, 5, 252, 1);
+    width: 350px;
+    font-weight: bold;
+}
+
+.Add-wrds{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.input-container {
+  display: flex; /* Makes the children (input and button) align horizontally */
+  align-items: center; /* Vertically centers the children */
+  border-radius: 25px; /* Adjust for a rounded look */
+  overflow: hidden; /* Ensures the children stay within the rounded border */
+  width: 300px; /* Example width */
+  background-color:rgba(118, 121, 253, 1); /* Light background color */
+  color: rgba(230, 229, 255, 1);
+}
+
+#input-field {
+  flex-grow: 1; /* Allows the input to take up all available space */
+  border: none;
+  background: transparent; /* Makes the input's background transparent */
+  padding: 10px 15px;
+  outline: none; /* Removes the default focus outline */
+  font-size: 16px;
+}
+
+input::placeholder {
+  color:rgba(230, 229, 255, 1) ;
+}
+
+#add-button {
+  border: none;
+  background-color:f; /* A blue background for the button */
+  color: white;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 25px 25px 25px 25px; /* Creates rounded corners on the right side */
+  font-size: 20px;
+  display: flex; /* Use flex to center the '+' symbol */
+  justify-content: center;
+  align-items: center;
+  color: rgba(118, 121, 253, 1);
+  font-weight: bold;
+}
+
+.Glossary{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(103, 2, 162, 1);
+  border-radius: 10px;
+  margin-top: 20px;
+  width: 300px;
+  height: 200px;
+
+}
+
+.search-container {
+  display: flex; /* Makes the children (input and button) align horizontally */
+  align-items: center; /* Vertically centers the children */
+  justify-content: center;
+  border-radius: 25px; /* Adjust for a rounded look */
+  overflow: hidden; /* Ensures the children stay within the rounded border */
+  width: 260px; /* Example width */
+  background-color:rgba(118, 121, 253, 1); /* Light background color */
+  color: rgba(230, 229, 255, 1);
+}
+
+#search-field{
+  flex-grow: 1; /* Allows the input to take up all available space */
+  border: none;
+  background: transparent; /* Makes the input's background transparent */
+  padding: 10px 15px;
+  outline: none; /* Removes the default focus outline */
+  font-size: 15px;
+}
+
+#search-btn {
+  border: none;
+  background-color:rgba(118, 121, 253, 1); /* A blue background for the button */
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex; /* Use flex to center the '+' symbol */
+  justify-content: center;
+  align-items: center;
+
+}
+
+.content{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.block{
+  width: 250px;
+  height: 100px;
+  background-color: aliceblue;
+  background-color: rgba(1, 2, 38, 1);
+  border-radius: 30px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+
+
+}
+
+#title{
+  width: 220px;
+  height: 15px;
+  background-color: rgba(118, 121, 253, 1);
+  border-radius: 30px 30px 0 0;
+  display: flex;
+  padding: 10px;
+  padding-left: 20px;
+  justify-content: flex-start;
+  align-items: center;
+  font-weight: bold;
+
+}
+
+#def{
+  font-size: 12px;
+  text-align: start;
+  padding-left: 10px;
+  padding: 5px;
+  padding-left: 10px;
+  font-style: italic;
+  color: rgba(191, 191, 191, 1);
+  display: flex;
+  max-width: fit-content;
+  max-height: fit-content;
+}
